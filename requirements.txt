@@ -1,0 +1,33 @@
+# Core ML
+torch
+torch-geometric
+scikit-learn
+joblib
+numpy
+
+# API Server
+fastapi
+uvicorn
+pydantic
+requests
+
+# Digital Twin
+redis
+
+# Data Pipeline
+faker
+tqdm
+
+# RL Environment
+gymnasium
+
+# Google Cloud / AI
+google-cloud-aiplatform
+google-cloud-pubsub
+google-cloud-bigquery
+vertexai
+
+# Testing
+pytest
+pytest-mock
+fakeredis

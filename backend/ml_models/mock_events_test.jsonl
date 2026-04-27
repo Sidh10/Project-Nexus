@@ -1,0 +1,4 @@
+{"event_type": "shipment_created", "id": "S1", "origin": "Seattle", "destination": "Portland", "start_time": "2026-04-26T10:00:00Z"}
+{"event_type": "waypoint_update", "shipment_id": "S1", "timestamp": "2026-04-26T10:15:00Z", "location_lat_lon": {"lat": 47.6, "lon": -122.3}, "speed": 60, "status": "in_transit"}
+{"event_type": "disruption", "type": "traffic", "severity": "high", "affected_shipments": ["S1"], "timestamp": "2026-04-26T10:20:00Z"}
+{"event_type": "waypoint_update", "shipment_id": "S1", "timestamp": "2026-04-26T10:45:00Z", "location_lat_lon": {"lat": 46.5, "lon": -122.5}, "speed": 30, "status": "delayed"}
